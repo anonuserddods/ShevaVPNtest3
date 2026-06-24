@@ -10,7 +10,7 @@ API_TOKEN = "8907652281:AAFrlMa5y0ATF0O6y-IedLn7XiNsA59eArM"
 CRYPTO_PAY_TOKEN = "557740:AAgfnpkZTLPszaKe9qbvkEsO8mO5l8jpHoB"
 SUPPORT_USERNAME = "https://t.me/ehvao"
 CRYPTO_API_URL = "https://pay.crypt.bot/api"
-ADMIN_ID = 123456789  # Замени на свой Telegram ID
+ADMIN_ID = 8788000843
 
 PHONE_PATHS = {
     "welcome": "/storage/emulated/0/ShevaVPN/welcom.jpg",
