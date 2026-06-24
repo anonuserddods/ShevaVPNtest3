@@ -1,0 +1,5 @@
+aiogram
+aiohttp
+aiofiles
+certifi>=2023.7.22
+pydantic
